@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Lexend+Giga:wght@100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+    <title>Document</title>
+
+
+
+
+
+</head>
+
+<body>
+    <header id="navbar">
+        <h2 id="logo">Aurelian</h2>
+        <div id="navIconSection">
+            <a class="navIcon" id="iconRooms" onClick="scrollToRooms()">Rooms</a>
+            <a class="navIcon" id="iconExperience" onclick="scrollToExp()">Experience</a>
+            <a class="navIcon" id="iconContact" onclick="scrollToContact()">Contact</a>
+        </div>
+        <button class="btn1" onclick="scrollToRooms()">BOOK NOW</button>
+    </header>
+    <main id="landingPage">
+        <h3 class="smallText">
+            Mediterranean Luxury Retreat
+        </h3>
+        <h1 class="bigText" id="">
+            Where Elegance Meets Serenity
+        </h1>
+        <p class="smallText2">
+            Nestled along the coast, Aurelian offers an unforgettable escape where timeless luxury meets the warmth of
+            Mediterranean hospitality.
+        </p>
+    </main>
+    <article id="accommodations">
+        <h3 class="text1">
+            Accommodations
+        </h3>
+        <h5 class="text2">
+            Our Rooms & Suites
+        </h5>
+        <div id="cardContainer">
+            <section class="card">
+                <div class="imgContainer">
+
+                    <img class="imageHolder1" src="assest/img1.jpg" alt="img1">
+                </div>
+                <h3 class="cardText1">Classic Suite</h3>
+                <p class="cardText2">Elegant interiors with garden views and luxurious amenities.</p>
+                <p class="cardText3">From $320 / night</p>
+            </section>
+            <section class="card">
+                <div class="imgContainer">
+
+                    <img class="imageHolder1" src="assest/img2.jpg" alt="img1">
+                </div>
+                <h3 class="cardText1">Ocean View Deluxe</h3>
+                <p class="cardText2">Panoramic sea views with a private balcony and king bed.</p>
+                <p class="cardText3">From $480 / night</p>
+            </section>
+            <section class="card">
+                <div class="imgContainer">
+
+                    <img class="imageHolder1" src="assest/img3.jpg" alt="img1">
+                </div>
+                <h3 class="cardText1">Penthouse Suite</h3>
+                <p class="cardText2">A skyline retreat with panoramic windows and premium furnishings.</p>
+                <p class="cardText3">From $750 / night</p>
+            </section>
+        </div>
+    </article>
+    <div class="experience">
+        <h3 class="text1">
+            The Aurelian Experience
+        </h3>
+        <h5 class="text2">
+            Curated for You
+        </h5>
+        <div class="iconCollectorSet">
+            <section class="iconCollector">
+                <i class="fa-solid fa-person-swimming"></i>
+                <p>Infinity Pool</p>
+            </section>
+            <section class="iconCollector">
+                <i class="fa-solid fa-utensils"></i>
+                <p>Fine Dining</p>
+            </section>
+            <section class="iconCollector">
+                <i class="fa-solid fa-crown"></i>
+                <p>Luxury Spa</p>
+            </section>
+            <section class="iconCollector">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                <p>Private Beach</p>
+            </section>
+        </div>
+        <div class="pictureCollectorSet">
+            <section class="pictureCollector">
+                <div>
+                    <img class="image" src="assest/img4.jpg" alt="img4">
+                </div>
+                <h3 class="cardText1">
+                    Pool & Wellness
+                </h3>
+                <p class="cardText2">
+                    Unwind at our oceanfront infinity pool or rejuvenate with a bespoke spa treatment.
+                </p>
+            </section>
+            <section class="pictureCollector">
+                <div>
+                    <img class="image" src="assest/img5.jpg" alt="img5">
+                </div>
+                <h3 class="cardText1">
+                    Dining
+                </h3>
+                <p class="cardText2">
+                    Savour locally inspired cuisine prepared by our award-winning culinary team.
+                </p>
+            </section>
+        </div>
+    </div>
+    <div class="contact">
+        <section class="sec1">
+            <p class="aText1">
+                Get in Touch
+            </p>
+            <h2 class="aText2">
+                We'd Love to
+                Hear From You
+            </h2>
+            <div id="impDetailContainer">
+                <section id="impDetail" >
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+                    <section >
+                        <p class="contactText1">
+                            Address
+                        </p>
+                        <p class="contactText2">
+                            42 Coastal Drive, Amalfi Coast, Italy
+                        </p>
+                    </section>
+                </section>
+                <section id="impDetail">
+                    <div>
+                        <i class="fa-solid fa-phone-volume"></i>
+
+                    </div>
+                    <section>
+                        <p class="contactText1">
+                            Phone
+                        </p>
+                        <p class="contactText2">
+                            +39 089 123 4567
+                        </p>
+                    </section>
+                </section>
+                <section id="impDetail">
+                    <div>
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+                    <section>
+                        <p class="contactText1">
+                            Email
+                        </p>
+                        <p class="contactText2">
+                            reservations@aurelian.com
+                        </p>
+                    </section>
+                </section>
+            </div>
+        </section>
+   <div class="contact-form">
+    <form>
+        <section class="row">
+            <div class="field">
+                <label for="fname">FIRST NAME</label>
+                <input type="text" id="fname">
+            </div>
+
+            <div class="field">
+                <label for="lname">LAST NAME</label>
+                <input type="text" id="lname">
+            </div>
+        </section>
+
+        <div class="field">
+            <label for="email">EMAIL</label>
+            <input type="email" id="email">
+        </div>
+
+        <div class="field">
+            <label for="message">MESSAGE</label>
+            <textarea id="message"></textarea>
+        </div>
+
+        <div class="field">
+            <input type="submit" value="SEND MESSAGE" class="btn">
+        </div>
+    </form>
+</div>
+    </div>
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <h3>Aurelian</h3>
+            <p>Mediterranean Luxury Retreat</p>
+        </div>
+
+        <nav class="footer-nav">
+            <a href="#">ROOMS</a>
+            <a href="#">EXPERIENCE</a>
+            <a href="#">CONTACT</a>
+            <a href="#">PRIVACY</a>
+        </nav>
+
+        <div class="footer-right">
+            © 2026 Aurelian Hotel
+        </div>
+
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

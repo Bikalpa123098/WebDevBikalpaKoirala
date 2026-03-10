@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* background-color: #F9F7F6; */
+    font-family: "Montserrat", sans-serif;
+    /* font-weight: 300; */
+    letter-spacing: 1px;
+    /* text-transform: uppercase; */
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 2.3rem 5rem;
+    align-items: center;
+    width: 100%;
+    height: 2.5rem;
+    box-sizing: border-box;
+    background: #fff;
+    position: fixed;
+    text-decoration: none;
+    z-index: 100;
+    border: 1px solid #EDEAE9;
+}
+#logo{
+    font-family: "Lora", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-size: 1.2rem;
+  font-style: normal;
+}
+#navIconSection {
+    display: flex;
+    row-gap: 10rem;
+    width: 20%;
+    justify-content: space-between;
+    align-items: top;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #F9F7F6;
+    font-size: 0.73rem;
+
+}
+.navIcon{
+    text-decoration: none;
+    color: #A29990;
+}
+.navIcon:hover{
+    color: black;
+    cursor: pointer;
+}
+.btn1 {
+    background: #53402D;
+    border: none;
+    border-radius: 0;
+    padding: 0.65rem 1.60rem;
+    color: #F9F7F6;
+    font-size: 0.8rem;
+}
+
+
+#landingPage {
+    height: 100lvh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:#F9F7F6 ;
+ background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+                    url('assest/hotel-hero-Dxcw5Ek0.jpg');
+  background-size: cover;}
+
+
+
+.bigText{
+  font-family: "Playfair Display", serif;
+  color: #F9F7F6;
+  font-size: 4rem;
+  font-weight: 300;
+  width: 30rem;
+    text-align: center;
+    padding: 2px;
+}
+.smallText{
+       font-family: "Montserrat", sans-serif;
+           letter-spacing: 2px;
+    font-weight: 420;
+    font-size: 0.8rem;
+    color: #eae6e4;
+    text-transform: uppercase;
+    font-weight: 300;
+    width: 30rem;
+    text-align: center;
+    padding: 2px;
+}
+.smallText2{
+       font-family: "Montserrat", sans-serif;
+           letter-spacing: 0.5px;
+    font-weight: 420;
+    font-size: 0.88rem;
+    color: #c6c2bf;
+    text-align: center;
+    font-weight: 400;
+    width: 30rem;
+    padding-top: 25px;
+      line-height: 2; 
+}
+#accommodations{
+   min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:black ;
+    padding: 3rem;
+}
+#cardContainer{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    padding: 2px;
+}
+.card{
+    height: 44rem;
+    width: 28rem;
+    padding: 10px;
+          overflow: hidden; /* Clips the zoomed image */
+
+}
+.imgContainer{
+    overflow: hidden;
+}
+.imageHolder1{
+    height: 35rem;
+    width: 28rem;
+    object-fit: cover;
+    box-sizing: border-box;
+      overflow: hidden; /* Clips the zoomed image */
+}
+.imageHolder1:hover{
+      transition: transform 0.8s ease; /* Smooth animation over 0.3 seconds */
+        transform: scale(1.05); /* Zooms the image to 120% of its original size */
+}
+.cardText1{
+      font-family: "Lora", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  padding-top: 10px;
+  /* width: 25rem; */
+}
+.cardText2{
+       font-family: "Montserrat", sans-serif;
+           letter-spacing: 0.6px;
+    font-weight: 420;
+    font-size: 0.9rem;
+    color: #a6a4a2;
+    padding-top: 10px;
+    /* width: 25rem; */
+      line-height: 1.5; 
+}
+.cardText3{
+         font-family: "Montserrat", sans-serif;
+           letter-spacing: 0.5px;
+    font-size: 0.8rem;
+    padding-top: 10px;
+    color: #cd9546e9;
+    font-weight: 500;
+    /* width: 25rem; */
+      line-height: 1.5; 
+}
+.text1{
+        font-family: "Montserrat", sans-serif;
+           letter-spacing: 2px;
+    font-weight: 420;
+    font-size: 0.8rem;
+    color: #A29990;
+    text-transform: uppercase;
+    font-weight: 300;
+    width: 30rem;
+    text-align: center;
+    padding-top:2.8rem;
+}
+.text2{
+      font-family: "Playfair Display", serif;
+  /* color: #F9F7F6; */
+  font-size: 2.5rem;
+  font-weight: 200;
+  width: 30rem;
+    text-align: center;
+    padding: 0.7rem 0 4rem 0;
+}
+
+
+
+
+
+
+
+.iconCollectorSet{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: full;
+    margin: 1rem 0 2rem 0;
+}
+.iconCollector{
+    margin:0 7.1rem 2rem 7.2rem ;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: black;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.experience{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction: column;
+    background: #F4F2F0;
+    padding: 3rem 5rem 6.9rem 5rem;
+}
+i{
+    color: #B18443;
+    font-size: 1.5rem;
+    padding: 1rem 1rem 1rem 0;
+}
+
+.pictureCollectorSet{
+    display: flex;
+    justify-content: center;
+    align-items:start;
+    margin-top: 1.4rem;
+}
+.pictureCollector{
+   
+      padding: 10px;
+      margin: 10;
+}
+.image{
+ height: 31.1rem;
+    width: 42rem;
+      object-fit: cover;
+    box-sizing: border-box;
+      overflow: hidden;
+}
+.cardText1{
+     font-family: "Playfair Display", serif;
+  font-size: 1.33rem;
+  font-weight: 150;
+  width: 30rem;
+  padding-top: 1.2rem;
+    /* text-align: center; */
+}
+.cardText2{
+    font-family: "Montserrat", sans-serif;
+    letter-spacing: 1;
+    font-size: 0.85rem;
+    color: #8f8d8b;
+    /* text-transform: uppercase; */
+    font-weight: 400;
+   
+    /* text-align: center; */
+    /* padding-top:2.8rem; */
+}
+
+.contact{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:0 6rem;
+}
+.aText1{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #8f8d8b;
+    font-size: 0.73rem;
+}
+/* .sec1{
+width: 50%;
+} */
+.aText2{
+          font-family: "Playfair Display", serif;
+  /* color: #F9F7F6; */
+  font-size: 2.5rem;
+  font-weight: 400;
+  width: 18rem;
+    padding: 0;
+}
+#impDetailContainer{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    padding: 2rem 0 2rem 0;
+
+}
+#impDetail{
+
+display: flex;
+justify-content: start;
+align-items: center;
+}
+.contactText1{
+      color: black;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+.contactText2{
+        font-family: "Montserrat", sans-serif;
+    letter-spacing: 1;
+    font-size: 0.85rem;
+    color: #8f8d8b;
+    /* text-transform: uppercase; */
+    font-weight: 400;
+}
+.contact-form{
+    /* background:#e8e4e1; */
+    padding:6.5rem 0 4rem 0;
+    width: 47.5%;
+}
+
+.row{
+    display:flex;
+    gap:30px;
+}
+
+.field{
+    display:flex;
+    justify-content:start;
+    flex-direction:column;
+    margin-bottom:19px;
+    flex:1;
+}
+
+label{
+    font-size:13px;
+    letter-spacing:2px;
+    color:#8a7a6b;
+    margin-bottom:12px;
+}
+
+input,
+textarea{
+    border:none;
+    border-bottom:1px solid #cfc7c1;
+    background:transparent;
+    padding:10px 0;
+    font-size:14px;
+    outline:none;
+}
+
+textarea{
+    resize:none;
+    height:80px;
+}
+
+.btn{
+   background: #53402D;
+    border: none;
+    border-radius: 0;
+    padding: 0.8rem 1.9rem;
+    color: #F9F7F6;
+    font-size: 0.8rem;
+    width:180px;
+}
+
+.btn:hover{
+    background:#4a3828;
+}
+.btn1:hover{
+    background:#4a3828;
+}
+.footer{
+    background:#e8e4e1;
+    padding:2rem 3.8rem;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-left h3{
+
+        font-family: "Lora", sans-serif;
+
+    margin:0;
+    font-size:1.5rem;
+    font-weight:500;
+    color:#1f1f1f;
+}
+
+.footer-left p{
+    margin:5px 0 0;
+    font-size:0.8rem;
+    color:#8a7a6b;
+}
+
+.footer-nav{
+    display:flex;
+    gap:2rem;
+}
+
+.footer-nav a{
+    text-decoration:none;
+    font-size:0.8rem;
+    letter-spacing:1.5px;
+    color:#8a7a6b;
+}
+
+.footer-nav a:hover{
+    color:#4a3828;
+}
+
+.footer-right{
+    font-size:  0.7rem;;
+    color:#8a7a6b;
+    font-weight: 450;
+}
